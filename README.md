@@ -17,20 +17,9 @@ The repository contains the following files in its root directory:
 - **var_declaration.c** — Example source file illustrating variable declarations and print statements in C.
 - **README.md** — This documentation file.
 
-All files are placed at the root level for easy access and navigation.
-
 ---
 
-## 📝 Example Topics Covered
-
-- Writing and compiling a simple "Hello, World!" program in C
-- Understanding object files and executables
-- Working with variables and print statements
-- Experimenting with test cases and random code snippets
-
----
-
-## 🚀 Getting Started
+## Getting Started
 
 1. **Clone the repository:**
    ```bash
@@ -55,10 +44,9 @@ All files are placed at the root level for easy access and navigation.
 
 ---
 
-## 🙋 About
+## About
 
 Maintained by [Astro-Joe](https://github.com/Astro-Joe)
 
----
 
-> _“Learning C is a great way to understand programming fundamentals. Practice, experiment, and enjoy the process!”_
+
