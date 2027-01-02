@@ -1,0 +1,5 @@
+CompileFlags:
+  Add: [-std=c99, -Wall, -Wextra, -Wpedantic, -Wshadow]
+Diagnostics:
+  ClangTidy:
+    Add: [bugprone-*, cert-*, clang-analyzer-*, portability-*, readability-*]
